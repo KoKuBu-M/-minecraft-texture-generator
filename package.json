@@ -1,0 +1,38 @@
+{
+  "name": "blockbench-cursor-integration",
+  "version": "1.0.0",
+  "description": "BlockBenchとCursorを連携させるためのツール",
+  "type": "module",
+  "main": "scripts/blockbench-helper.js",
+  "scripts": {
+    "watch": "node scripts/watch-blockbench.js",
+    "export": "node scripts/auto-export.js",
+    "setup": "node scripts/setup-project.js",
+    "launch": "node scripts/launch-blockbench.js",
+    "blockbench": "node scripts/launch-blockbench.js",
+    "bb:new": "node scripts/blockbench-commands.js new",
+    "bb:open": "node scripts/blockbench-commands.js open",
+    "generate": "node scripts/texture-generator.js",
+    "edit": "node scripts/texture-editor.js",
+    "project": "node scripts/blockbench-project-generator.js",
+    "workflow": "node scripts/complete-workflow.js",
+    "apply": "node scripts/apply-to-minecraft.js",
+    "minecraft": "node scripts/apply-to-minecraft.js cursor-texture-pack --launch",
+    "setup-github": "node scripts/setup-github.js",
+    "setup-git": "node scripts/setup-git-user.js"
+  },
+  "keywords": [
+    "blockbench",
+    "minecraft",
+    "texture",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "sharp": "^0.33.0",
+    "openai": "^4.20.0",
+    "dotenv": "^16.3.1"
+  }
+}
