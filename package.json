@@ -27,8 +27,12 @@
     "texture",
     "automation"
   ],
-  "author": "",
+  "author": "KB",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KoKuBu-M/-minecraft-texture-generator.git"
+  },
   "dependencies": {
     "chokidar": "^3.5.3",
     "sharp": "^0.33.0",

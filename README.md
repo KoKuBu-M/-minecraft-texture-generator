@@ -2,6 +2,8 @@
 
 BlockBenchを使用してマインクラフトのアイテムテクスチャを作成するためのプロジェクトです。
 
+**GitHub**: https://github.com/KoKuBu-M/-minecraft-texture-generator
+
 ## プロジェクト構造
 
 ```
